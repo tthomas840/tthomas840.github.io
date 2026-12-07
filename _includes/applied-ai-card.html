@@ -1,0 +1,24 @@
+<article class="applied-card applied-card--{{ include.project.theme }}">
+  <div class="applied-card-media">
+    {% if include.project.image %}
+      <img src="{{ include.project.image | relative_url }}" alt="{{ include.project.image_alt | escape }}">
+    {% else %}
+      <span class="applied-card-mark" aria-hidden="true">{% if include.project.theme == 'hari' %}Hari<span class="applied-thread"></span>{% else %}<span class="applied-book"></span>{% endif %}</span>
+    {% endif %}
+  </div>
+  <div class="applied-card-body">
+    <p class="applied-card-meta">{{ include.project.category }} <span aria-hidden="true">·</span> <span class="applied-status">{{ include.project.status }}</span></p>
+    <h2><a href="{{ include.project.url | relative_url }}">{{ include.project.title }}</a></h2>
+    <p class="applied-subtitle">{{ include.project.subtitle }}</p>
+    <p>{{ include.project.description }}</p>
+    <ul class="applied-topics" aria-label="Topics">
+      {% for topic in include.project.topics %}<li>{{ topic }}</li>{% endfor %}
+    </ul>
+    <div class="applied-links">
+      <a href="{{ include.project.url | relative_url }}">View project</a>
+      {% if include.project.demo_url %}<a href="{{ include.project.demo_url }}">Live demo</a>{% endif %}
+      {% if include.project.github_url %}<a href="{{ include.project.github_url }}">GitHub</a>{% endif %}
+      {% if include.project.publication_url %}<a href="{{ include.project.publication_url }}">Publication</a>{% endif %}
+    </div>
+  </div>
+</article>

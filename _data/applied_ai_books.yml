@@ -1,0 +1,7 @@
+# Add a book under books when publication details are ready.
+# Fields: title, cover, cover_alt, description, sample_url, editions,
+# publication, purchase_url, download_url.
+books: []
+# Add these when the creative and review process can be described publicly.
+editorial_process:
+quality_assurance:
