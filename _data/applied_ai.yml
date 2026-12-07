@@ -14,16 +14,16 @@
     - Human-centered design
 
 - title: AI-Assisted Bilingual Ebooks
-  subtitle: Interactive bilingual reading with an AI conversation partner
+  subtitle: Exploring AI-supported engagement with minority-language media
   category: Language and educational technology
   status: In development
   theme: ebooks
   url: /applied-ai/ai-assisted-bilingual-ebooks/
   description: >-
-    An independent project exploring how an AI reading companion can ask engaging questions as people read bilingual ebooks, encouraging meaningful use of bilingual and minority languages.
+    An independent project exploring how an AI agent might deepen engagement with bilingual ebooks and minority-language media by asking questions that invite active language use.
   topics:
     - AI-supported reading
     - Bilingual literacy
     - Conversational agents
+    - Minority-language media
     - Minority-language use
-    - Human-centered AI

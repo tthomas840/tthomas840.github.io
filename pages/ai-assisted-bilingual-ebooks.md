@@ -1,19 +1,19 @@
 ---
 layout: page
 title: AI-Assisted Bilingual Ebooks
-description: An in-development project exploring AI-supported bilingual reading and minority-language use through engaging questions from a conversational agent.
+description: An in-development project exploring how an AI agent can support engagement with bilingual ebooks, minority-language media, and active language use.
 permalink: /applied-ai/ai-assisted-bilingual-ebooks/
 page_class: applied-ai-page-content
 ---
 
 <article class="applied-detail applied-detail--ebooks">
   <p class="applied-card-meta">Language and educational technology <span aria-hidden="true">·</span> <span class="applied-status">In development</span></p>
-  <p class="applied-detail-subtitle">Interactive bilingual reading with an AI conversation partner</p>
+  <p class="applied-detail-subtitle">Exploring AI-supported engagement with minority-language media</p>
   <div class="applied-detail-book" aria-hidden="true"><span class="applied-book"></span></div>
 
   <h2>Overview</h2>
-  <p>This independent project explores bilingual ebooks that readers can engage with alongside an AI agent. The agent would ask engaging questions during reading, creating opportunities to use both languages and discuss the story rather than simply read it from start to finish.</p>
-  <p>The aim is to support bilingual literacy and meaningful use of minority languages through interactive reading. My approach draws on language science, cognition, and human-centered AI, with attention to the quality of the questions and the linguistic and cultural integrity of each book.</p>
+  <p>This independent project explores how an AI agent might help people engage more deeply with bilingual ebooks and minority-language media. By asking engaging questions during reading, the agent could invite readers to discuss a story and actively use the languages it features.</p>
+  <p>The idea was inspired by my earlier work on Spanish–English conversational-agent educational media projects with the Converse to Learn group. This project is separate from, and not affiliated with, Converse to Learn. It brings that experience together with my interest in bilingual literacy, minority-language use, and responsible human-centered AI.</p>
   <p>Potential language pairings include Basque–Spanish and Welsh–English. Further information, book previews, and publication details will be added as the project develops.</p>
 
   {% assign book_details = site.data.applied_ai_books %}
